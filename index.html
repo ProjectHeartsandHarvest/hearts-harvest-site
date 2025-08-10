@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hearts & Harvest</title>
+<style>
+/* --- RESET --- */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family: Arial, sans-serif; line-height:1.5; color:#333;}
+
+/* --- HEADER --- */
+header {
+  background:#fff;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+  position:sticky; top:0; z-index:10;
+}
+nav {
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0.8rem 1rem;
+}
+nav a.logo {font-size:1.4rem; font-weight:bold; color:#1a4d2e; text-decoration:none;}
+nav ul {display:flex; list-style:none; gap:1rem;}
+nav ul li a {text-decoration:none; color:#333; font-weight:500;}
+nav ul li a:hover {color:#1a4d2e;}
+
+/* --- HERO --- */
+.hero {
+  background:url('https://via.placeholder.com/1600x600') center/cover no-repeat;
+  text-align:center;
+  padding:5rem 1rem;
+  color:#fff;
+}
+.hero h1 {
+  font-size:2.5rem;
+  font-weight:bold;
+  text-shadow:0 2px 4px rgba(0,0,0,0.4);
+}
+.hero p {
+  margin:1rem 0;
+  font-size:1.2rem;
+  text-shadow:0 1px 3px rgba(0,0,0,0.3);
+}
+.hero .buttons {
+  margin-top:1.5rem;
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.hero .buttons a {
+  background:#1a4d2e;
+  color:#fff;
+  padding:0.8rem 1.2rem;
+  border-radius:4px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:background 0.2s;
+}
+.hero .buttons a:hover {background:#145124;}
+
+/* --- FOOTER --- */
+footer {
+  background:#1a4d2e;
+  color:#fff;
+  padding:1rem;
+  text-align:center;
+  font-size:0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo">Hearts & Harvest</a>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Find Food</a></li>
+      <li><a href="#">Our Mission</a></li>
+      <li><a href="#">Our Work</a></li>
+      <li><a href="#">Give Help</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Fighting Hunger. Serving with Love. Creating Change.</h1>
+  <p>Together, we can make a difference in our community.</p>
+  <div class="buttons">
+    <a href="#">Donate</a>
+    <a href="#">Find Food</a>
+    <a href="#">Give Help</a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Hearts & Harvest. All Rights Reserved.
+</footer>
+
+</body>
+</html>
